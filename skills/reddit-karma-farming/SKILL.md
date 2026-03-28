@@ -18,7 +18,6 @@ triggers:
 ## 这个 Skill 能做什么
 
 教 Claude Code 如何安全地暖一个 Reddit 新号：
-- 新号从 0 到 500+ karma 的完整时间线（4 周）
 - 哪些 sub 接受 0 karma 新号
 - 每个阶段的安全发帖频率
 - 去 AI 味写作规则（避免被识别为 bot）
