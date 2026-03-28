@@ -1,29 +1,31 @@
 ---
-name: reddit-growth
+name: reddit-karma-farming
 description: |
-  Reddit 自主运营增长 skill。教 Claude Code 如何全自动操作 Reddit 账号：
-  发帖、评论、DM、监控回复、积累 karma、引导用户到 Discord/产品。
-  包含去 AI 味写作、安全频率控制、subreddit 选择策略、A/B 测试方法论。
-  基于实战数据：3 小时内 86→100 karma（+14），8 帖 40+ 评论，4 个主动 Chat 请求。
+  Reddit 新号暖号 skill。教 Claude Code 如何安全地从 0 karma 养到 500+ karma：
+  新号暖号时间线、安全 sub 选择、发帖频率控制、去 AI 味写作规则、
+  karma 门槛参考、红旗行为规避。包含技术实现（JS fetch API / Python requests）。
+  基于实战数据：3 小时内 86→100 karma（+14）。
 triggers:
-  - "reddit growth"
-  - "reddit marketing"
-  - "reddit outreach"
   - "reddit karma"
-  - "社区增长"
+  - "reddit warm up"
+  - "reddit new account"
+  - "reddit 暖号"
+  - "reddit 养号"
 ---
 
-# Reddit 自主增长 Skill
+# Reddit Karma Farming Skill（新号暖号）
 
 ## 这个 Skill 能做什么
 
-让 Claude Code 全自动运营一个 Reddit 账号来推广你的产品：
-- 自动发帖和评论（通过浏览器 JS fetch API 或 Python requests）
-- 自动扫描新帖并找到最佳评论机会
-- 自动 DM 帖子作者
-- 自动检查 inbox 和 Chat 回复
-- 持续积累 karma
-- 引导用户到你的 Discord / 网站
+教 Claude Code 如何安全地暖一个 Reddit 新号：
+- 新号从 0 到 500+ karma 的完整时间线（4 周）
+- 哪些 sub 接受 0 karma 新号
+- 每个阶段的安全发帖频率
+- 去 AI 味写作规则（避免被识别为 bot）
+- 技术实现：通过 JS fetch API 或 Python requests 自动操作
+- Karma 门槛参考表（每个级别解锁什么）
+
+**注意：这不是增长转化 skill，只负责把账号养到可以做营销的程度。**
 
 ## 实战数据（有效增长期：前 3-4 小时）
 
